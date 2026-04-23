@@ -1,0 +1,16 @@
+monitor:
+  check_interval: 30
+  target_rate: 4.75
+
+api:
+  okx_url: "https://okx.cab"
+  fiat_url: "https://open.er-api.com/v6/latest/USD"
+
+strategy:
+  p2p_buy_fee: 1.012    # 检查这一行是否存在且缩进正确
+  p2p_sell_fee: 0.990
+  bank_fee: 1.015
+
+smtp:
+  server: "smtp.qq.com"
+  port: 465
